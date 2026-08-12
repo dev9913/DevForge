@@ -1,6 +1,5 @@
 name: Devforage-Ci
-on:
-  workflow_dispatch
+on: 
   push:
     branch: "main"
   pull_request:
